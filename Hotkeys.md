@@ -1,4 +1,4 @@
-### How do toggle the hotkeys?
+### How do I, toggle the hotkeys?
 Example, pressing the, "**F**" keybind on tools such as, "**bucket**" or "**carrot_on_a_stick**".
 
 ### What does each keybind do?
