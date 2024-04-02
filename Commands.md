@@ -15,6 +15,7 @@ Example, type the following command, "***/team join mc_painters [username]***"
 - **/trigger paint_fill set [amount]** - Creates a filled in square.
 - **/trigger paint_hollow set [amount]** - Creates a cube with a hollow inside.
 - **/trigger paint_outline set [amount]** - Creates a square outline.
+- **/trigger paint_walls set [amount]** - Creates a wall outline.
 
 ### How do I uninstall?
 - /function #mc_worldpainter:uninstall
