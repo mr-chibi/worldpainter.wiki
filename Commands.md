@@ -20,6 +20,8 @@
 - **/trigger paint_tools** - grants player variety of tools for painting.
 - **/trigger paint_sel** - resets all tools & selections.
 
+***
+
 ### Mr_Chibi's Limited World Painter [3D Commands]:
 **NOTE**: If you like these to speed up you can also do following command:<br>
 ***/tick rate [amount]***, but when you're done using it you set it back to vanilla's rate of ***/tick rate 20***
