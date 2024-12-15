@@ -9,6 +9,7 @@ Example, pressing the, "**F**" keybind on tools such as, "**bucket**" or "**carr
 
 > ### Masking Brush
 - Player is holding **"Paint Brush", minecraft:carrot_on_a_stick** <br> *presses **"F"** keybind it will tell the player to right click to When holding block in your "mainhand" & block in "hotbar 2nd slot" & right click it will replace the block.*
+
 **_Example, [Cracked Stone Brick] Replaces [Polished Andesite]_**
 
 > ### Schematic Brush
